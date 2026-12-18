@@ -18,5 +18,6 @@ require("plugins.neo-tree") -- árvore lateral de arquivos
 require("plugins.blink") -- autocomplete (precisa vir antes do LSP)
 require("plugins.lsp") -- LSP: TypeScript/JavaScript (tsc)
 require("plugins.conform") -- formatação com Prettier ao salvar
+require("plugins.treesitter") -- highlighting e indentação (parsers)
 
--- Próximas etapas: treesitter, acabamento (autocmds, git na config)...
+-- Próxima etapa: acabamento (autocmds, git na config)...
