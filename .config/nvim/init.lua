@@ -10,5 +10,7 @@ require("config.keymaps") -- atalhos
 
 -- Plugins (cada arquivo em lua/plugins/ instala e configura um plugin)
 require("plugins.colorscheme") -- tema de cores (vim.pack)
+require("plugins.which-key") -- menu de atalhos
+require("plugins.telescope") -- busca de arquivos, texto, buffers e ajuda
 
--- Próximas etapas: telescope, which-key, ...
+-- Próximas etapas: gitsigns, lualine, LSP (JS/TS)...
