@@ -7,6 +7,7 @@
 
 require("config.options") -- opções do editor
 require("config.keymaps") -- atalhos
+require("config.autocmds") -- autocmds (eventos automáticos)
 
 -- Plugins (cada arquivo em lua/plugins/ instala e configura um plugin)
 require("plugins.colorscheme") -- tema de cores (vim.pack)
