@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "tokyonight.nvim": {
+      "rev": "590951094a8f0b422b17c45788500fd719de86aa",
+      "src": "https://github.com/folke/tokyonight.nvim"
+    }
+  }
+}

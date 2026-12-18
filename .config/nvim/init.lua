@@ -8,4 +8,7 @@
 require("config.options") -- opções do editor
 require("config.keymaps") -- atalhos
 
--- Próximas etapas (plugins) entram aqui, ex.: require("plugins.colorscheme")
+-- Plugins (cada arquivo em lua/plugins/ instala e configura um plugin)
+require("plugins.colorscheme") -- tema de cores (vim.pack)
+
+-- Próximas etapas: telescope, which-key, ...
