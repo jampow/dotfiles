@@ -12,5 +12,8 @@ require("config.keymaps") -- atalhos
 require("plugins.colorscheme") -- tema de cores (vim.pack)
 require("plugins.which-key") -- menu de atalhos
 require("plugins.telescope") -- busca de arquivos, texto, buffers e ajuda
+require("plugins.gitsigns") -- sinais e ações do git
+require("plugins.lualine") -- barra de status
+require("plugins.neo-tree") -- árvore lateral de arquivos
 
--- Próximas etapas: gitsigns, lualine, LSP (JS/TS)...
+-- Próximas etapas: LSP (JS/TS), autocomplete, formatação...
