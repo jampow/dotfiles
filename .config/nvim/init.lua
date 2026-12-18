@@ -15,5 +15,8 @@ require("plugins.telescope") -- busca de arquivos, texto, buffers e ajuda
 require("plugins.gitsigns") -- sinais e ações do git
 require("plugins.lualine") -- barra de status
 require("plugins.neo-tree") -- árvore lateral de arquivos
+require("plugins.blink") -- autocomplete (precisa vir antes do LSP)
+require("plugins.lsp") -- LSP: TypeScript/JavaScript (tsc)
+require("plugins.conform") -- formatação com Prettier ao salvar
 
--- Próximas etapas: LSP (JS/TS), autocomplete, formatação...
+-- Próximas etapas: treesitter, acabamento (autocmds, git na config)...
